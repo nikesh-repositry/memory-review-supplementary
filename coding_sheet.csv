@@ -1,0 +1,33 @@
+id,benchmark,citekey,year,venue,languages,non_english,parallel_multi,indic,romanized,code_mixed,surface_noise,update,forgetting,privacy,identity,stagewise,uncertainty,llm_judge,data_source,coding_note,confidence,provenance,category
+B01,MSC,xu2022msc,2022,ACL,EN,N,N,N,N,N,N,N,N,N,N,N,Y,N,crowdworkers,uncertainty cell low confidence: verify error bars in human eval,medium,typed,A
+B02,DuLeMon,xu2022dulemon,2022,Findings ACL,ZH,Y,N,N,N,N,N,N,N,N,N,Y,N,N,crowdworkers,persona extraction and retrieval scored separately,high,typed,A
+B03,CareCall-mem,bae2022keep,2022,Findings EMNLP,KO,Y,N,N,N,N,N,Y,Y,N,N,Y,Y,N,LLM-generated + human edited,memory operations PASS/APPEND/DELETE/REPLACE,high,llm,A
+B04,Conversation Chronicles,jang2023cc,2023,EMNLP,EN,N,N,N,N,N,N,N,N,N,N,P,Y,N,LLM-generated,std only; summarizer judged separately,medium,llm,A
+B05,MemoryBank,zhong2024memorybank,2024,AAAI,EN+ZH,Y,P,N,N,N,N,N,N,N,N,Y,N,N,LLM-generated dialogues + human probes,97 EN and 97 ZH probing questions,high,llm,B
+B06,LoCoMo,maharana2024locomo,2024,ACL,EN,N,N,N,N,N,N,N,N,N,N,Y,N,N,LLM-generated + human edited,F1 QA; retrieval recall for RAG variants,high,llm,B
+B07,PerLTQA,du2024perltqa,2024,SIGHAN Workshop,ZH,Y,N,N,N,N,N,N,N,N,N,Y,N,Y,LLM-generated + human verified,classification/retrieval/synthesis subtasks,medium,llm,B
+B08,DialSim,kim2024dialsim,2026,ICLR Workshop (MemAgents) (arXiv 2024),EN,N,N,N,N,N,N,Y,N,N,Y,Y,Y,N,TV scripts + curated QA,name-swap adversarial setting; std over 3 runs; year = year of cited version (ICLR 2026 workshop); first arXiv release 2024,high,scripted,E
+B09,MemDaily (MemSim),zhang2025memsim,2025,NeurIPS,ZH (inferred),Y,N,N,N,N,N,N,N,N,P,Y,Y,N,LLM-generated (Bayesian simulator),language inferred: examples translated to EN for display; noise = distractor messages,medium,llm,B
+B10,MADial-Bench,he2025madial,2025,NAACL,ZH+EN,Y,P,N,N,N,N,N,N,N,N,Y,N,N,LLM-generated + manually refined,retrieval (MAP/MRR/nDCG) vs recognition/generation,high,llm,A
+B11,LongMemEval,wu2025longmemeval,2025,ICLR,EN,N,N,N,N,N,N,Y,N,N,N,Y,N,Y,LLM-simulated + human edited,judge agreement with experts reported,high,llm,B
+B12,PrefEval,zhao2025prefeval,2025,ICLR,EN (inferred),N,N,N,N,N,N,Y,N,N,N,N,N,Y,LLM-assisted + manually curated,conflicting preferences; judge checked on 200 samples,high,llm,C
+B13,KEEM,kang2025keem,2025,COLING,KO,Y,N,N,N,N,N,Y,Y,N,N,N,N,N,human chats + LLM summaries,"memory-update dataset compared with DELETE/REPLACE ops; user turns from human Korean MSC corpus (AI Hub), memory summaries LLM-generated",medium,typed,A
+B14,REALTALK,lee2025realtalk,2025,arXiv,EN,N,N,N,N,N,Y,N,N,N,N,N,Y,Y,real human messaging (21 days),naturally informal text (abbreviations; slang; typos),high,typed,B
+B15,MemBench,tan2025membench,2025,Findings ACL,EN (inferred),N,N,N,N,N,N,Y,Y,N,N,N,N,N,LLM-generated from recommendation data,PII fields exist in profiles but privacy not tested; noise = distractor news,medium,llm,B
+B16,PersonaMem,jiang2025personamem,2025,arXiv,EN,N,N,N,N,N,N,Y,N,N,N,N,N,N,LLM-generated,MCQ accuracy; evolving preferences,high,llm,C
+B17,MemoryAgentBench,hu2026memoryagentbench,2026,ICLR,EN (inferred),N,N,N,N,N,N,Y,Y,N,N,Y,N,P,reformatted long-context data + new synthetic,selective forgetting / conflict resolution competency,high,llm,B
+B18,BEAM,tavakoli2026beam,2026,ICLR,EN (inferred),N,N,N,N,N,N,Y,N,N,N,N,N,Y,LLM-generated + human-validated questions,contradiction resolution ability; nugget judge,high,llm,B
+B19,HaluMem,chen2025halumem,2025,arXiv,EN (inferred),N,N,N,N,N,N,Y,Y,N,N,Y,N,Y,LLM-generated personas,operation-level: extraction/updating/QA,high,llm,D
+B20,CIMemories,mireshghallah2026cimemories,2026,ICLR,EN (inferred),N,N,N,N,N,N,N,N,Y,N,N,Y,Y,synthetic profiles,contextual-integrity leakage; variability across repeated runs reported,medium,llm,F
+B21,EvolMem,shen2026evolmem,2026,arXiv,EN (inferred),N,N,N,N,N,N,Y,N,N,N,N,N,P,variable-tracking + LLM-generated,contradictory information injected,medium,llm,B
+B22,PERMA,liu2026perma,2026,arXiv,EN (+fragments),N,N,N,N,P,P,Y,N,N,N,Y,N,N,profile-grounded LLM simulation,noise types incl. colloquial and multilingual fragments; no typos/romanization,medium,llm,C
+B24,EngramaBench,acuna2026engrama,2026,arXiv,EN (inferred),N,N,N,N,N,N,P,N,N,N,N,N,N,LLM-generated,150 queries; authors note small n; single author,medium,llm,B
+B25,RUMBA,shevtsova2026rumba,2026,arXiv,RU+EN,Y,Y,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,human-written user turns + model replies,deliberate spelling/grammar errors; bootstrap CIs,high,typed,B
+B26,Parallel EN-ES-HI-ZH memory benchmark,agarwal2026same,2026,NeurIPS Workshop (PALM),EN+ES+HI+ZH,Y,Y,Y,NS,N,N,N,N,N,N,Y,Y,NS,synthetic profiles,three trials; retrieval vs extraction diagnostics; script of Hindi not stated,medium,llm,B
+B27,MemCtrl,tong2026memctrl,2026,NeurIPS Workshop (Agents in the Wild),not stated,NS,N,N,N,N,N,N,Y,Y,N,N,N,NS,not stated (motivated by real user-ChatGPT logs),Incognito/Forget/Withhold instruction compliance; language not stated on abstract page,medium,NS,F
+B28,Memora,uddin2026memora,2026,Findings ACL,EN (inferred),N,N,N,N,N,N,Y,Y,N,N,N,N,Y,LLM-simulated sessions (10 personas),FAMA metric penalises obsolete memories; judge agreement kappa reported but no score uncertainty,medium,llm,B
+B29,LoCoMo-Plus,li2026locomoplus,2026,ACL,EN (inferred),N,N,N,N,N,N,N,N,N,N,N,N,NS,extends LoCoMo with constructed probes,implicit constraints under cue-trigger disconnect,medium,llm,C
+B30,EverMemBench,hu2026evermembench,2026,arXiv,not stated,NS,N,N,N,N,N,Y,N,N,Y,P,N,P,constructed multi-party multi-group dialogues,"open-ended answers LLM-judged, MCQ exact match; oracle-evidence setting isolates reasoning from retrieval; language not stated in paper",medium,NS,E
+B31,GroupMemBench,yang2026groupmembench,2026,NeurIPS,EN,N,N,N,N,N,N,Y,N,N,Y,P,N,Y,graph-grounded LLM synthesis,English only; GPT judge checked on 100 items (99% agreement); failures split into retrieval vs reasoning; no CIs on accuracy,medium,llm,E
+B32,PerMem-Bench,in2026permem,2026,NeurIPS,EN (inferred),N,N,N,N,N,N,P,N,N,N,Y,N,Y,LLM-simulated dialogues from synthetic personas,retention/retrieval/QA scored separately; judge F1 vs human reported,medium,llm,C
+B33,OP-Bench,hu2026opbench,2026,arXiv,EN,N,N,N,N,N,N,N,N,N,N,N,N,Y,instances built on LoCoMo histories + human review,"over-personalization: irrelevance, repetition, sycophancy",medium,llm,C
