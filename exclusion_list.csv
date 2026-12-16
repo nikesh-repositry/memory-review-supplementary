@@ -1,0 +1,8 @@
+work,citekey,reason_category,reason
+FORGETMENOT,jarin2026forgetmenot,evaluation harness or audit without new data,Audit of commercial agents; no released benchmark dataset
+Indi-RomCoM,das2026indiromcom,single-prompt or single-conversation study,Scores single romanized Indic-English instructions; no cross-session memory
+Query-Following vs Context-Anchoring,kim2026query,single-prompt or single-conversation study,Within-conversation language switching; no cross-session memory
+MemPrompt,madaan2022memprompt,method paper,Proposes a memory-augmented method; introduces no benchmark
+Mem-Gallery,bei2026memgallery,multimodal or egocentric benchmark,Multimodal long-term conversational memory
+MAPS,hofman2025maps,task or multi-agent memory benchmark,Agent performance and security; not conversational memory of user facts
+LMEB,zhao2026lmeb,retrieval-only embedding benchmark,Scores embeddings only; no memory pipeline
